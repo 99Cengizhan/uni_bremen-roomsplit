@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423758514773",
+    "project_id": "roomsplit-30f30",
+    "storage_bucket": "roomsplit-30f30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423758514773:android:f7941eb14360dcd40522dc",
+        "android_client_info": {
+          "package_name": "com.example.roomsplit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTXKKq29QmdtB28lMA4obk8CmyHhxI7Ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
